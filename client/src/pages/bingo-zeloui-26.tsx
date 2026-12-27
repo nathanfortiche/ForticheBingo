@@ -23,19 +23,19 @@ const BINGO_DATA = {
         status: "0/2",
         completed: false,
       },
-      { text: "Voyager avec ma mère", status: "En cours", completed: false },
+      { text: "Voyager avec ma mère", status: "Fait - Londres !", completed: true },
     ],
     [
-      { text: "Lire 35 livres", status: "21/35", completed: false },
+      { text: "Lire 35 livres", status: "31/35", completed: false },
       {
         text: "Passer le code de la route",
         status: "Pas commencé",
         completed: false,
       },
-      { text: "Voir 130 films", status: "103/130", completed: false },
+      { text: "Voir 130 films", status: "136/130", completed: true },
       {
         text: "Organiser un week-end retraite d'écriture",
-        status: "Pas commencé",
+        status: "En cours",
         completed: false,
       },
     ],
@@ -62,8 +62,8 @@ const BINGO_DATA = {
       },
       {
         text: "Constituer un album photo",
-        status: "Commencé",
-        completed: false,
+        status: "Fait !",
+        completed: true,
       },
       {
         text: "Faire un plongeon dans le documentaire",
