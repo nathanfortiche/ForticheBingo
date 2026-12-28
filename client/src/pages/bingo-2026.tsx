@@ -33,7 +33,7 @@ const BINGO_DATA = {
         status: "Pas commencé, je crois que je n'ai plus assez d'équilibre",
         completed: false,
       },
-      { text: "Voir 130 films", status: "85/130", completed: false },
+      { text: "Voir 130 films", status: "109/130", completed: false },
       {
         text: "Me faire tatouer",
         status: "Δ S ≥ 0",
