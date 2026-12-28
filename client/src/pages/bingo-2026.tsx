@@ -18,12 +18,12 @@ const BINGO_DATA = {
       { text: "Passer le permis", status: "Pas commencé", completed: false },
       {
         text: "Refaire des vidéos longues",
-        status: "Pas commencé",
+        status: "Pas commencé, j'ai fait des streams à la place",
         completed: false,
       },
       {
         text: "Collectionner tous les arts de Rondoudou",
-        status: "17/27",
+        status: "22/27, ceux qui sont raisonnables",
         completed: false,
       },
     ],
@@ -41,8 +41,8 @@ const BINGO_DATA = {
       },
       {
         text: "100k TikTok + Insta cumulés",
-        status: "99,4k/100k",
-        completed: false,
+        status: "103k/100k",
+        completed: true,
       },
     ],
     [
@@ -73,7 +73,7 @@ const BINGO_DATA = {
         status: "ENFIN LIBRE !",
         completed: true,
       },
-      { text: "Finir 12 livres", status: "9/12", completed: false },
+      { text: "Finir 12 livres", status: "10/12", completed: false },
       {
         text: "Collab avec un musée/média",
         status: "Pas commencé",
@@ -81,8 +81,8 @@ const BINGO_DATA = {
       },
       {
         text: "Faire 111 séances de sport",
-        status: "80/111",
-        completed: false,
+        status: "116/111",
+        completed: true,
       },
     ],
   ],
